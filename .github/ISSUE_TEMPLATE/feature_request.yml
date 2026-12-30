@@ -1,0 +1,57 @@
+name: 💡 Feature request
+description: Suggest an idea or improvement for Folio.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make Folio better! Describe the problem you want to solve before jumping to a solution.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Is your request related to something that annoys you or is missing?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe how you imagine the feature working.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any other approaches or workarounds you have thought about.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Ink / brushes
+        - Shapes / diagram tool
+        - Journals / pages / templates
+        - Clips / text / photos
+        - Export (PNG / PDF / PPTX)
+        - .folio import / export
+        - Interface / settings
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      options:
+        - label: I would like to help implement this feature.
+        - label: I searched existing issues and this has not been requested yet.
+          required: true

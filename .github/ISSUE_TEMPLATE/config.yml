@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 💬 Questions and ideas
+    url: https://github.com/Cesario-sgv/Folio/discussions
+    about: Ask questions, share your journals or discuss ideas with the community.
+  - name: 🔒 Report a security vulnerability
+    url: https://github.com/Cesario-sgv/Folio/security/advisories/new
+    about: Please report security issues privately, never in a public issue.
