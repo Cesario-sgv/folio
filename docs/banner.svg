@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Folio — open-source handwriting notebook for Windows</title>
+  <desc id="desc">Folio wordmark with hand-drawn ink strokes, watercolour swatches and paper pages.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10141c"/>
+      <stop offset="0.55" stop-color="#1b2230"/>
+      <stop offset="1" stop-color="#2a1d17"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2a9d8f" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#2a9d8f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e76f51"/>
+      <stop offset="0.5" stop-color="#f4a261"/>
+      <stop offset="1" stop-color="#e9c46a"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fcf8ef"/>
+      <stop offset="1" stop-color="#efe5d0"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Backdrop -->
+  <rect width="1280" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="1010" cy="165" r="330" fill="url(#glow)"/>
+
+  <!-- Left: wordmark and tagline -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="72" y="44" width="222" height="30" rx="15" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="88" y="64" font-size="13" font-weight="600" letter-spacing="2.2" fill="#e9c46a">OPEN SOURCE · MIT</text>
+  </g>
+
+  <text x="64" y="166" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-weight="700" fill="#f8f1e3">Folio</text>
+  <path d="M72 184 C 128 195, 196 172, 262 184" fill="none" stroke="url(#ink)" stroke-width="5" stroke-linecap="round"/>
+
+  <text x="72" y="226" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic" fill="#d8cbb4">Write freely. Sketch naturally. Remember everything.</text>
+  <text x="72" y="266" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.4" fill="#8fa3bf">C# · .NET 8 · WINDOWS · PNG / PDF / PPTX</text>
+
+  <!-- Right: paper and ink -->
+  <g transform="rotate(-7 1020 162)">
+    <rect x="872" y="54" width="330" height="216" rx="16" fill="#e7dcc6" filter="url(#shadow)"/>
+  </g>
+
+  <g transform="rotate(3 1010 162)">
+    <rect x="840" y="50" width="344" height="222" rx="16" fill="url(#paper)" filter="url(#shadow)"/>
+
+    <!-- ruled lines -->
+    <g stroke="#dccfb8" stroke-width="1.5">
+      <line x1="874" y1="104" x2="1150" y2="104"/>
+      <line x1="874" y1="136" x2="1150" y2="136"/>
+      <line x1="874" y1="168" x2="1150" y2="168"/>
+      <line x1="874" y1="200" x2="1150" y2="200"/>
+      <line x1="874" y1="232" x2="1150" y2="232"/>
+    </g>
+
+    <!-- watercolour blooms -->
+    <ellipse cx="918" cy="116" rx="44" ry="32" fill="#e9c46a" fill-opacity="0.5"/>
+    <ellipse cx="950" cy="130" rx="40" ry="30" fill="#2a9d8f" fill-opacity="0.38"/>
+
+    <!-- expressive ink stroke -->
+    <path d="M884 190 C 912 146, 942 214, 974 176 S 1030 160, 1064 184" fill="none" stroke="#2b2b2e" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- recognised shapes -->
+    <circle cx="1070" cy="114" r="17" fill="none" stroke="#c8483b" stroke-width="4"/>
+    <path d="M1006 228 L1030 190 L1054 228 Z" fill="none" stroke="#3566b0" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M1082 220 L1130 198 M1114 192 L1130 198 L1120 214" fill="none" stroke="#2b2b2e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- tiny tick marks -->
+    <path d="M892 108 l6 6 l11 -13" fill="none" stroke="#2f8f8b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Palette dots -->
+  <g>
+    <circle cx="116" cy="298" r="6" fill="#c8483b"/>
+    <circle cx="138" cy="298" r="6" fill="#e8883a"/>
+    <circle cx="160" cy="298" r="6" fill="#e5b93c"/>
+    <circle cx="182" cy="298" r="6" fill="#7fa36b"/>
+    <circle cx="204" cy="298" r="6" fill="#2f8f8b"/>
+    <circle cx="226" cy="298" r="6" fill="#3566b0"/>
+    <circle cx="248" cy="298" r="6" fill="#7a4e86"/>
+  </g>
+</svg>
