@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/Cesario-sgv/Folio/actions/workflows/build.yml"><img src="https://github.com/Cesario-sgv/Folio/actions/workflows/build.yml/badge.svg" alt="Build status"></a>
+  <a href="https://github.com/Cesario-sgv/folio/actions/workflows/build.yml"><img src="https://github.com/Cesario-sgv/folio/actions/workflows/build.yml/badge.svg" alt="Build status"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2ea44f?style=for-the-badge" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 8">
   <img src="https://img.shields.io/badge/platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Platform: Windows">
@@ -16,6 +16,27 @@
   Write, sketch, highlight and organise journals with natural ink tools — then export to PNG, PDF or PowerPoint.<br>
   <em>Your notes stay on your machine. No account, no cloud, no subscription.</em>
 </p>
+
+---
+
+## 🖼️ Screenshots
+
+<p align="center">
+  <img src="docs/screenshot-ink.png" alt="Folio canvas: pen strokes, watercolour strokes and text on a dotted page" width="100%">
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshot-shapes.png" alt="Folio diagram tool: rectangles, circles, triangles, arrows and bullet text on a grid page"></td>
+    <td width="50%"><img src="docs/screenshot-shelf.png" alt="Folio journal shelf with the sample journal cover"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Diagram tool, shapes and bullet lists on a grid page</sub></td>
+    <td align="center"><sub>Journal shelf with the sample journal created on first launch</sub></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Real screenshots of the sample “Bem-vindo ao Folio” journal (light theme, Portuguese interface).</sub></p>
 
 ---
 
@@ -93,10 +114,10 @@ engine, the shape recogniser, the tile-based page runtime, the PDF and PowerPoin
 ### Build and run from source
 
 ```powershell
-git clone https://github.com/Cesario-sgv/Folio.git
+git clone https://github.com/Cesario-sgv/folio.git
 cd Folio
 dotnet build Folio.csproj -c Release
-.\bin\Release\net8.0-windows\win-x86\Folio.exe
+.\bin\Release\net8.0-windows\Folio.exe
 ```
 
 Or use the helper script, which wraps `dotnet build`:
@@ -123,7 +144,7 @@ Folio ships with an acceptance suite that exercises the real engine and the real
 mixing, shape recognition, persistence, crash recovery, autosave and all export formats:
 
 ```powershell
-.\bin\Release\net8.0-windows\win-x86\Folio.exe --selftest
+.\bin\Release\net8.0-windows\Folio.exe --selftest
 ```
 
 The run writes `folio-selftest.txt` to the current directory and exits with code `0` when everything passes.
@@ -199,7 +220,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for a tour of the engine and da
 - [ ] Improvements to accessibility and keyboard-only navigation
 - [ ] Optional encrypted local backups of the journal library
 
-Have an idea? Open a [feature request](https://github.com/Cesario-sgv/Folio/issues/new/choose) — contributions of
+Have an idea? Open a [feature request](https://github.com/Cesario-sgv/folio/issues/new/choose) — contributions of
 every size are welcome.
 
 ## 🤝 Contributing
@@ -207,7 +228,7 @@ every size are welcome.
 Contributions are what make open source great. Whether it is a bug report, a documentation fix or a new feature:
 
 1. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the development setup and guidelines.
-2. Check the [open issues](https://github.com/Cesario-sgv/Folio/issues) — issues labelled **good first issue** are a
+2. Check the [open issues](https://github.com/Cesario-sgv/folio/issues) — issues labelled **good first issue** are a
    great place to start.
 3. Open a pull request using the provided template.
 
