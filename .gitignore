@@ -1,0 +1,28 @@
+# Build output
+bin/
+obj/
+dist/
+out/
+
+# Local tooling (vendored Roslyn, no longer required with the .NET 8 SDK)
+tools/
+
+# Local scratch / reference downloads
+dotnet8.html
+
+# Generated self-test report and error log
+folio-selftest.txt
+folio-error.log
+
+# IDE and user-specific files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+
+# OS noise
+Thumbs.db
+Desktop.ini
+.DS_Store
