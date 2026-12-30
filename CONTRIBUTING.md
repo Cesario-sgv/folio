@@ -24,7 +24,7 @@ Requirements: Windows 10/11 and the [.NET 8 SDK](https://dotnet.microsoft.com/do
 git clone https://github.com/Cesario-sgv/Folio.git
 cd Folio
 dotnet build Folio.csproj -c Release
-.\bin\Release\net8.0-windows\win-x86\Folio.exe
+.\bin\Release\net8.0-windows\Folio.exe
 ```
 
 Useful commands:
@@ -34,7 +34,7 @@ Useful commands:
 | `.\build.ps1` | Release build via `dotnet build` |
 | `.\build.ps1 -Publish` | Single-file framework-dependent build in `dist\` |
 | `.\build.ps1 -Publish -SelfContained -Runtime win-x64` | Self-contained single-file build |
-| `.\bin\Release\net8.0-windows\win-x86\Folio.exe --selftest` | Runs the acceptance self-test and writes `folio-selftest.txt` |
+| `.\bin\Release\net8.0-windows\Folio.exe --selftest` | Runs the acceptance self-test and writes `folio-selftest.txt` |
 
 The project has **no NuGet dependencies** — keep it that way unless there is a very strong reason.
 

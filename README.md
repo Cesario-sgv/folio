@@ -96,7 +96,7 @@ engine, the shape recogniser, the tile-based page runtime, the PDF and PowerPoin
 git clone https://github.com/Cesario-sgv/Folio.git
 cd Folio
 dotnet build Folio.csproj -c Release
-.\bin\Release\net8.0-windows\win-x86\Folio.exe
+.\bin\Release\net8.0-windows\Folio.exe
 ```
 
 Or use the helper script, which wraps `dotnet build`:
@@ -123,7 +123,7 @@ Folio ships with an acceptance suite that exercises the real engine and the real
 mixing, shape recognition, persistence, crash recovery, autosave and all export formats:
 
 ```powershell
-.\bin\Release\net8.0-windows\win-x86\Folio.exe --selftest
+.\bin\Release\net8.0-windows\Folio.exe --selftest
 ```
 
 The run writes `folio-selftest.txt` to the current directory and exits with code `0` when everything passes.
