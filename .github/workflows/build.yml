@@ -27,7 +27,7 @@ jobs:
         run: dotnet build Folio.csproj -c Release --nologo
 
       - name: Upload build output
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: folio-win-build
           path: bin/Release/net8.0-windows/
