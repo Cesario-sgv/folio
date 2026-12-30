@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>Folio</AssemblyName>
+    <RootNamespace>Folio</RootNamespace>
+    <Platforms>x86;x64</Platforms>
+  </PropertyGroup>
+</Project>
