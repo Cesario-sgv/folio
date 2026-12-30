@@ -10,8 +10,8 @@ uphold it. Report unacceptable behaviour to <cesariosingeve@gmail.com>.
 
 ## Ways to contribute
 
-- **Report a bug** with the [bug report template](https://github.com/Cesario-sgv/Folio/issues/new/choose).
-- **Request a feature** with the [feature request template](https://github.com/Cesario-sgv/Folio/issues/new/choose).
+- **Report a bug** with the [bug report template](https://github.com/Cesario-sgv/folio/issues/new/choose).
+- **Request a feature** with the [feature request template](https://github.com/Cesario-sgv/folio/issues/new/choose).
 - **Improve documentation** — typos, unclear steps and missing examples all count.
 - **Write code** — look for issues labelled `good first issue` or `help wanted`.
 - **Share Folio** — a star or a mention helps more developers find the project.
@@ -21,10 +21,10 @@ uphold it. Report unacceptable behaviour to <cesariosingeve@gmail.com>.
 Requirements: Windows 10/11 and the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0).
 
 ```powershell
-git clone https://github.com/Cesario-sgv/Folio.git
+git clone https://github.com/Cesario-sgv/folio.git
 cd Folio
 dotnet build Folio.csproj -c Release
-.\bin\Release\net8.0-windows\win-x86\Folio.exe
+.\bin\Release\net8.0-windows\Folio.exe
 ```
 
 Useful commands:
@@ -34,7 +34,7 @@ Useful commands:
 | `.\build.ps1` | Release build via `dotnet build` |
 | `.\build.ps1 -Publish` | Single-file framework-dependent build in `dist\` |
 | `.\build.ps1 -Publish -SelfContained -Runtime win-x64` | Self-contained single-file build |
-| `.\bin\Release\net8.0-windows\win-x86\Folio.exe --selftest` | Runs the acceptance self-test and writes `folio-selftest.txt` |
+| `.\bin\Release\net8.0-windows\Folio.exe --selftest` | Runs the acceptance self-test and writes `folio-selftest.txt` |
 
 The project has **no NuGet dependencies** — keep it that way unless there is a very strong reason.
 
